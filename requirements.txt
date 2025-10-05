@@ -1,0 +1,35 @@
+# End-to-End Shipment Tracking Dashboard - Python Dependencies
+# Core data processing
+pandas==2.1.4
+numpy==1.24.3
+requests==2.31.0
+
+# Database connectivity
+pyodbc==5.0.1
+sqlalchemy==2.0.23
+
+# Scheduling and automation
+schedule==1.2.0
+
+# Configuration management
+configparser==6.0.0
+
+# Data visualization (for testing and analysis)
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.17.0
+
+# Excel integration
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Logging and monitoring
+colorlog==6.8.0
+
+# API and web utilities
+urllib3==2.1.0
+certifi==2023.11.17
+
+# Development and testing
+pytest==7.4.3
+pytest-cov==4.1.0
